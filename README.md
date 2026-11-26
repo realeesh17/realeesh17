@@ -59,7 +59,7 @@
 
 **In progress**
 - 🔄 IBM SOC Practices
-- 🔄 CCNA (Udemy)
+- 🔄 CCNA
 
 **Up next**
 - 🎯 CompTIA Security+
@@ -74,7 +74,7 @@
 | [90DaysOfCyberSecurity](https://github.com/realeesh17/90DaysOfCyberSecurity) | Forked 90-day cybersecurity study plan I follow for structured learning | 📖 Learning |
 | [Senitizer](https://github.com/realeesh17/Senitizer) | Python project | 🛠️ Built |
 | [Portfolio](https://github.com/realeesh17/Portfolio-) | Personal portfolio website built with React | 🌐 Built |
-| **Home SOC Lab** | Splunk/ELK + Sysmon on a Windows VM, simulating attacks with Atomic Red Team and writing up the investigations | 🚧 Planned |
+| **Home SOC Lab** | Splunk/ELK + Sysmon on a Windows VM, simulating attacks with Atomic Red Team and writing up the investigations | 🚧 In-Progress |
 | **Active Directory Attack Lab** | Build a domain, then attack and defend it | 🚧 Planned |
 | **AI-assisted SOC Triage** | Feed alerts through an LLM for enrichment, and document what it catches vs. misses | 🚧 Planned |
 
